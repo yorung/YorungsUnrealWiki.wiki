@@ -19,3 +19,4 @@ GCの参照を辿る場所
 
 ## その他
 * NewObjectのときにRF_MarkAsRootSetフラグを指定するとGCされない（AddToRootと同じ効果）
+* GUObjectArray ... すべてのオブジェクトを保持する場所？
