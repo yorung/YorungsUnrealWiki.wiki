@@ -16,3 +16,6 @@ GCの参照を辿る場所
 * UClass::CallAddReferencedObjects
 * UClass::ClassAddReferencedObjects
 * UObjectBaseUtility::AddToRoot
+
+## その他
+* NewObjectのときにRF_MarkAsRootSetフラグを指定する（AddToRootと同じ効果）
