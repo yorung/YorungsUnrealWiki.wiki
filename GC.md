@@ -7,6 +7,7 @@ GCの参照を辿る場所
 * UEngine::ConditionalCollectGarbage
 * UEngine::PerformGarbageCollectionAndCleanupActors
 * IncrementalPurgeGarbage
+* FReferenceFinder
 
 ## UObjectのGC関連メソッド
 
