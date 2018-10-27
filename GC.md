@@ -18,4 +18,4 @@ GCの参照を辿る場所
 * UObjectBaseUtility::AddToRoot
 
 ## その他
-* NewObjectのときにRF_MarkAsRootSetフラグを指定する（AddToRootと同じ効果）
+* NewObjectのときにRF_MarkAsRootSetフラグを指定するとGCされない（AddToRootと同じ効果）
