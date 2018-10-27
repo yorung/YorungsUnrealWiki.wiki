@@ -10,7 +10,7 @@ GCの参照を辿る場所
 
 ## UObjectのGC関連メソッド
 
-* UObject::AddReferencedObjects
+* UObject::AddReferencedObjects .... WITH_EDITORの場合のみ実装
 * UObject::CallAddReferencedObjects
 * UClass::CallAddReferencedObjects
 * UClass::ClassAddReferencedObjects
