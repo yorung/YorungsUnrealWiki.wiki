@@ -5,7 +5,7 @@ GCの参照を辿る場所
 * UnrealEngine.cpp
 * UEngine::ConditionalCollectGarbage
 * UEngine::PerformGarbageCollectionAndCleanupActors
-
+* IncrementalPurgeGarbage
 
 ## UObject
 
