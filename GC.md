@@ -1,5 +1,12 @@
 GCの参照を辿る場所
 
+## 
+* GarbageCollection.cpp
+* UnrealEngine.cpp
+** UEngine::ConditionalCollectGarbage
+** UEngine::PerformGarbageCollectionAndCleanupActors
+
+
 ## UObject
 
 * UObject::AddReferencedObjects
