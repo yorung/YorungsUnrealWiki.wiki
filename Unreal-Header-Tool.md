@@ -22,3 +22,5 @@
 
 ## UPROPERTYのゆくえ？
 * ConstructUPropertiesという関数があり、UPropertyクラスを作ります。UProperty::InitがUStruct::AddCppPropertyを呼び出しており、UPropertyをリンクドリストに追加します。UStruct::Childrenがリンクドリストの先頭のようです。
+* .gen.cppにはConstructUClassを呼び出しており、ここでConstructUPropertiesを呼びます。
+* UStruct::Children起点のAddReferencedObject関数があると思ったが... UStruct::AddReferencedObjectsでWITH_EDITORの場合のみChildren起点でリファレンスを収集しているように見える
