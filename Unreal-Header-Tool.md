@@ -19,4 +19,4 @@
 
 ## IMPLEMENT_CLASS
 * これは、.gen.cppに書かれる。IMPLEMENT_CLASSマクロそのものはObjectMacros.h に定義されている
-* UObject::AddReferencedObjects, AActor::AddReferencedObjects等がstaticな関数として定義されているが、これらはIMPLEMENT_CLASSによって定義されたUClassから呼び出されている。
+* UObject::AddReferencedObjects, AActor::AddReferencedObjects等がそれぞれstaticで定義されている。これらはIMPLEMENT_CLASSによって定義されたUClassが関数ポインタとして保持している。
