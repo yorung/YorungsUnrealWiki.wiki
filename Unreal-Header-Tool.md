@@ -13,10 +13,12 @@
 * operator newが定義され、StaticAllocateObjectという関数が内部で呼ばれる
 * UClass*を返すStaticClassが定義される
 
-
 ## *_STANDARD_CONSTRUCTORS
 * FObjectInitializer１つを引数に取るコンストラクタが定義される
 
 ## IMPLEMENT_CLASS
 * これは、.gen.cppに書かれる。IMPLEMENT_CLASSマクロそのものはObjectMacros.h に定義されている
 * UObject::AddReferencedObjects, AActor::AddReferencedObjects等がそれぞれstaticで定義されている。これらはIMPLEMENT_CLASSによって定義されたUClassが関数ポインタとして保持している。
+
+## UPROPERTYのゆくえ？
+* ConstructUPropertiesという関数があり、UPropertyクラスを作ります。UProperty::InitがUStruct::AddCppPropertyを呼び出しており、UPropertyをリンクドリストに追加します。UStruct::Childrenがリンクドリストの先頭のようです。
