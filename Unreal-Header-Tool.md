@@ -1,0 +1,5 @@
+## GENERATED_BODY() のしくみ
+
+* GENERATED_BODYマクロは ObjectMacros.h で定義されており、結局は*generated.hで生成されたコードを展開する。
+* GENERATED_BODYマクロを書いた位置にはファイル名やGENERATED_BODYが書かれた行数などが織り込まれたシンボルに置き換えられ、別のクラス用のGENERATED_BODYが間違って展開されないようになっている
+* TestUProperty/Source/TestUProperty/TestUPropertyCharacter.h というファイルの14行目に書いたGENERATED_BODY()は、TestUProperty_Source_TestUProperty_TestUPropertyCharacter_h_14_GENERATED_BODYというマクロに展開される。
