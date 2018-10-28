@@ -24,4 +24,4 @@
 * ConstructUPropertiesという関数があり、UPropertyクラスを複数作っている。UProperty::InitがUStruct::AddCppPropertyを呼び出しており、UPropertyをリンクドリストに追加する。UStruct::Childrenがリンクドリストの先頭と思われる。
 * .gen.cppにはConstructUClassを呼び出しており、ここでConstructUPropertiesを呼ぶ。
 * UStruct::Children起点のAddReferencedObject関数があると思ったが... UStruct::AddReferencedObjectsでWITH_EDITORの場合のみChildren起点でリファレンスを収集しているように見える
-* 予想としては、ブループリントクラスから継承されているActorのインスタンスは、ブループリントクラスを参照しているはずで、そのブループリントクラスがアセットを参照しているはず。Actorのインスタンスが増えてもクラスは１つなので、Actorを個別に何を参照しているかを調べにはいかないはず。
+* Actorのインスタンスは一つのUClassを参照するが、そのUClassクラスが参照するアセットを直接参照はしていないはず。Actorのインスタンスが増えてもクラスは１つなので、Actorを個別に何を参照しているかを調べにはいかないはず。
