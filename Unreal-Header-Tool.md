@@ -25,7 +25,13 @@
 * .gen.cppにはConstructUClassを呼び出しており、ここでConstructUPropertiesを呼ぶ。
 * UStruct::Children起点のAddReferencedObject関数があると思ったが... UStruct::AddReferencedObjectsでWITH_EDITORの場合のみChildren起点でリファレンスを収集しているように見える
 * Actorのインスタンスは一つのUClassを参照するが、そのUClassクラスが参照するアセットを直接参照はしていないはず。Actorのインスタンスが増えてもクラスは１つなので、Actorを個別に何を参照しているかを調べにはいかないはず。
-
-
+* UClassが参照するUObjectの調べ方
+TArray<UObject*> ObjectReferences;
 FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
 GetClass()->AddReferencedObjects(GetClass(), c);
+
+* Actorが参照するUObjectの調べ方
+TArray<UObject*> ObjectReferences;
+FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
+AddReferencedObjects(this, c);
+
