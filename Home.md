@@ -8,4 +8,4 @@ UE4のメモ
 
 [[GC]]
 
-[[UHT]]
+[[Unreal Header Tool]]
