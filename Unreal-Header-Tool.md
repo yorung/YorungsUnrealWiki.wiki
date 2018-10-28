@@ -15,3 +15,7 @@
 
 ## *_STANDARD_CONSTRUCTORS
 * FObjectInitializer１つを引数に取るコンストラクタが定義される
+
+## IMPLEMENT_CLASS
+* これは、.gen.cppに書かれる。IMPLEMENT_CLASSマクロそのものはObjectMacros.h に定義されている
+
