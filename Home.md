@@ -9,3 +9,5 @@ UE4のメモ
 [[GC]]
 
 [[Unreal Header Tool]]
+
+[[マクロ]]
