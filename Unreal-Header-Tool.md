@@ -20,7 +20,8 @@
 * これは、.gen.cppに書かれる。IMPLEMENT_CLASSマクロそのものはObjectMacros.h に定義されている
 * UObject::AddReferencedObjects, AActor::AddReferencedObjects等がそれぞれstaticで定義されている。これらはIMPLEMENT_CLASSによって定義されたUClassが関数ポインタとして保持している。
 
-## UPROPERTYのゆくえ？
-* ConstructUPropertiesという関数があり、UPropertyクラスを作ります。UProperty::InitがUStruct::AddCppPropertyを呼び出しており、UPropertyをリンクドリストに追加します。UStruct::Childrenがリンクドリストの先頭のようです。
-* .gen.cppにはConstructUClassを呼び出しており、ここでConstructUPropertiesを呼びます。
+## UPROPERTYで参照しているUObjectはどのようにGCから外されているか
+* ConstructUPropertiesという関数があり、UPropertyクラスを複数作っている。UProperty::InitがUStruct::AddCppPropertyを呼び出しており、UPropertyをリンクドリストに追加する。UStruct::Childrenがリンクドリストの先頭と思われる。
+* .gen.cppにはConstructUClassを呼び出しており、ここでConstructUPropertiesを呼ぶ。
 * UStruct::Children起点のAddReferencedObject関数があると思ったが... UStruct::AddReferencedObjectsでWITH_EDITORの場合のみChildren起点でリファレンスを収集しているように見える
+* 予想としては、ブループリントクラスから継承されているActorのインスタンスは、ブループリントクラスを参照しているはずで、そのブループリントクラスがアセットを参照しているはず。Actorのインスタンスが増えてもクラスは１つなので、Actorを個別に何を参照しているかを調べにはいかないはず。
