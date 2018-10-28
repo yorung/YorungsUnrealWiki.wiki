@@ -5,5 +5,8 @@
 * TestUProperty/Source/TestUProperty/TestUPropertyCharacter.h というファイルの14行目に書いたGENERATED_BODY()は、TestUProperty_Source_TestUProperty_TestUPropertyCharacter_h_14_GENERATED_BODYというマクロに展開される。
 
 ## DECLARE_CLASS
-* GENERATED_BODYから生成されるコードの１つ
-* 派生元クラスをtypedefし、Superという名前でアクセスできるようにしている
+* GENERATED_BODYから生成されるコードの１つで、DECLARE_CLASSマクロそのものはObjectMacros.h に定義されている
+* 派生元クラスをSuperの名前でtypedef
+* 自分自身をThisClassという名前でtypedef
+* StaticPackageというメソッドが定義され、例えば TEXT("/Script/TestUProperty") のような文字列を返す
+* operator newが定義され、StaticAllocateObjectという関数が内部で呼ばれる
