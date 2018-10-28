@@ -7,7 +7,6 @@ GCの参照を辿る場所
 * UEngine::ConditionalCollectGarbage
 * UEngine::PerformGarbageCollectionAndCleanupActors
 * IncrementalPurgeGarbage
-* FReferenceFinder
 
 ## UObjectのGC関連メソッド
 
@@ -18,6 +17,7 @@ GCの参照を辿る場所
 * UObjectBaseUtility::AddToRoot
 
 ## その他
+* FReferenceFinder
 * NewObjectのときにRF_MarkAsRootSetフラグを指定するとGCされない（AddToRootと同じ効果）
 * GUObjectArray ... すべてのオブジェクトを保持する場所？
 * 強制GC ... https://answers.unrealengine.com/questions/11348/force-garbage-collection.html
