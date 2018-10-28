@@ -26,7 +26,6 @@
 * UStruct::Children起点のAddReferencedObject関数があると思ったが... UStruct::AddReferencedObjectsでWITH_EDITORの場合のみChildren起点でリファレンスを収集しているように見える
 * Actorのインスタンスは一つのUClassを参照するが、そのUClassクラスが参照するアセットを直接参照はしていないはず。Actorのインスタンスが増えてもクラスは１つなので、Actorを個別に何を参照しているかを調べにはいかないはず。
 
-`
+
 FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
 GetClass()->AddReferencedObjects(GetClass(), c);
-`
