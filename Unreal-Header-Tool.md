@@ -13,9 +13,10 @@
 * operator newが定義され、StaticAllocateObjectという関数が内部で呼ばれる
 * UClass*を返すStaticClassが定義される
 
+
 ## *_STANDARD_CONSTRUCTORS
 * FObjectInitializer１つを引数に取るコンストラクタが定義される
 
 ## IMPLEMENT_CLASS
 * これは、.gen.cppに書かれる。IMPLEMENT_CLASSマクロそのものはObjectMacros.h に定義されている
-
+* UObject::AddReferencedObjects, AActor::AddReferencedObjects等がstaticな関数として定義されているが、これらはIMPLEMENT_CLASSによって定義されたUClassから呼び出されている。
