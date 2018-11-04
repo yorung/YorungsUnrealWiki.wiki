@@ -35,4 +35,4 @@ GCの参照を辿る場所
 TArray<UObject*> ObjectReferences;
 FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
 GetClass()->AddReferencedObjects(this, c); // thisはアクタ
-// AddReferencedObjects(this, c); // これはアクタのAddrefrencedObjectを呼ぶが、GetClass()->AddReferencedObjects内部で同じことをすると思われる
+// AddReferencedObjects(this, c); // これはアクタのAddrefrencedObjectを呼ぶが、GetClass()->AddReferencedObjects内部で同じことをすると思われる`
