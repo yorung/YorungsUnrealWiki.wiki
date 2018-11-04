@@ -23,8 +23,8 @@ GCの参照を辿る場所
 * 強制GC ... https://answers.unrealengine.com/questions/11348/force-garbage-collection.html
 
 ## UPROPERTYで参照しているUObjectはどのようにGCから外されているか
-* ConstructUPropertiesという関数があり、UPropertyクラスを複数作っている。UProperty::InitがUStruct::AddCppPropertyを呼び出しており、UPropertyをリンクドリストに追加する。UStruct::Childrenがリンクドリストの先頭と思われる。
 * .gen.cppにはConstructUClassを呼び出しており、ここでConstructUPropertiesを呼ぶ。これによりUPROPERTY宣言したプロパティはUClassから列挙できるようになる。（UStruct::PropertyLink等から辿れるようになる）
+* ConstructUPropertiesという関数があり、UPropertyクラスを複数作っている。UProperty::InitがUStruct::AddCppPropertyを呼び出しており、UPropertyをリンクドリストに追加する。UStruct::Childrenがリンクドリストの先頭と思われる。
 * UStruct::Children起点のAddReferencedObject関数があると思ったが... UStruct::AddReferencedObjectsでWITH_EDITORの場合のみChildren起点でリファレンスを収集しているように見える
 * AActor::AddReferencedObjectsを見ると、This->OwnedComponentsを参照しているオブジェクトとして登録している。（UActorComponent型）
 
@@ -34,12 +34,5 @@ GCの参照を辿る場所
 // UClassが参照するUObjectの調べ方
 TArray<UObject*> ObjectReferences;
 FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
-GetClass()->AddReferencedObjects(GetClass(), c);
-`
-
-`
-// Actorが参照するUObjectの調べ方
-TArray<UObject*> ObjectReferences;
-FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
-AddReferencedObjects(this, c);
-`
+GetClass()->AddReferencedObjects(this, c); // thisはアクタ
+// AddReferencedObjects(this, c); // これはアクタのAddrefrencedObjectを呼ぶが、GetClass()->AddReferencedObjects内部で同じことをすると思われる
