@@ -30,20 +30,14 @@
 
 `
 // UClassが参照するUObjectの調べ方
-
 TArray<UObject*> ObjectReferences;
-
 FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
-
 GetClass()->AddReferencedObjects(GetClass(), c);
 `
 
 `
 // Actorが参照するUObjectの調べ方
-
 TArray<UObject*> ObjectReferences;
-
 FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
-
 AddReferencedObjects(this, c);
 `
