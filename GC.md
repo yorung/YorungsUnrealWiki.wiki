@@ -1,4 +1,6 @@
-GCの参照を辿る場所
+## 強制的にGC実行
+* OBJ GC
+* ForceGarbageCollection
 
 ## GCを実行する場所
 
