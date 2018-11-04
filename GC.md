@@ -27,8 +27,8 @@ GCの参照を辿る場所
 * ConstructUPropertiesという関数があり、UPropertyクラスを複数作っている。UProperty::InitがUStruct::AddCppPropertyを呼び出しており、UPropertyをリンクドリストに追加する。UStruct::Childrenがリンクドリストの先頭と思われる。
 * UStruct::Children起点のAddReferencedObject関数があると思ったが... UStruct::AddReferencedObjectsでWITH_EDITORの場合のみChildren起点でリファレンスを収集しているように見える
 * AActor::AddReferencedObjectsを見ると、This->OwnedComponentsを参照しているオブジェクトとして登録している。（UActorComponent型）
-
-* Actorが参照するUObjectとUClassが参照するUObjectをそれぞれ調べる方法は以下の通り。
+* UClassのAddReferencedObjectsが収集するのはUObjectPropertyであり、AActor::AddReferencedObjectsが収集するリソースの実体とは異なることは注意。
+* UClassが参照するUObjectPropertyを調べる方法は以下の通り。
 
 `
 // UClassが参照するUObjectの調べ方
