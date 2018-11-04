@@ -19,25 +19,3 @@
 ## IMPLEMENT_CLASS
 * これは、.gen.cppに書かれる。IMPLEMENT_CLASSマクロそのものはObjectMacros.h に定義されている
 * UObject::AddReferencedObjects, AActor::AddReferencedObjects等がそれぞれstaticで定義されている。これらはIMPLEMENT_CLASSによって定義されたUClassが関数ポインタとして保持している。
-
-## UPROPERTYで参照しているUObjectはどのようにGCから外されているか
-* ConstructUPropertiesという関数があり、UPropertyクラスを複数作っている。UProperty::InitがUStruct::AddCppPropertyを呼び出しており、UPropertyをリンクドリストに追加する。UStruct::Childrenがリンクドリストの先頭と思われる。
-* .gen.cppにはConstructUClassを呼び出しており、ここでConstructUPropertiesを呼ぶ。これによりUPROPERTY宣言したプロパティはUClassから列挙できるようになる。（UStruct::PropertyLink等から辿れるようになる）
-* UStruct::Children起点のAddReferencedObject関数があると思ったが... UStruct::AddReferencedObjectsでWITH_EDITORの場合のみChildren起点でリファレンスを収集しているように見える
-* AActor::AddReferencedObjectsを見ると、This->OwnedComponentsを参照しているオブジェクトとして登録している。（UActorComponent型）
-
-* Actorが参照するUObjectとUClassが参照するUObjectをそれぞれ調べる方法は以下の通り。
-
-`
-// UClassが参照するUObjectの調べ方
-TArray<UObject*> ObjectReferences;
-FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
-GetClass()->AddReferencedObjects(GetClass(), c);
-`
-
-`
-// Actorが参照するUObjectの調べ方
-TArray<UObject*> ObjectReferences;
-FReferenceFinder c(ObjectReferences, nullptr, false, true, false, true);
-AddReferencedObjects(this, c);
-`
