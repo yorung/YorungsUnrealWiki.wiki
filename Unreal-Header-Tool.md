@@ -27,6 +27,7 @@
 * Actorのインスタンスは一つのUClassを参照するが、そのUClassクラスが参照するアセットを直接参照はしていないはず。Actorのインスタンスが増えてもクラスは１つなので、Actorを個別に何を参照しているかを調べにはいかないはず。
 
 * Actorが参照するUObjectとUClassが参照するUObjectをそれぞれ調べる方法は以下の通り。
+
 `
 // UClassが参照するUObjectの調べ方
 TArray<UObject*> ObjectReferences;
