@@ -46,6 +46,7 @@
 ### Notifierなど
 
 * BlockMovementInputNS ... 移動できなくなる。BP_PlayerControllerにbBlockedMovementとして実装
+* UseItemNS ... アイテムが使用されるタイミング。実装はSendGameplayEventToActorをEventTagだけ引数に呼んでいるだけ。
 
 ### その他
 
