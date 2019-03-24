@@ -9,7 +9,6 @@
 * プリフィクス GA_*
 * アニメーションモンタージュをプロパティに持つ
 * アビリティタグでアビリティ発動排他処理やキャンセルを制御可能
-* ActionRPGでは、Abilitiesフォルダ以下に作っていた
 * 命名規則：GA_[主体][武器]Melee
 * 命名規則：GA_[主体]Skill[スキル名]
 * 例: GA_PlayerAxeMelee
@@ -27,6 +26,7 @@
 
 * プリフィクス GE_*
 * プレイヤーのレベルに応じたダメージ量等の調整をCurve Tableを指定することで行うことも可能
+* ModifierとExecutionsがあり、プレイヤー初期値定義と行動（ダメージなど）両方に対応できる構造になっている
 
 ### コンボの実装
 
@@ -45,3 +45,4 @@
 
 * FGameplayTagはGameplayTagsというモジュールで、プラグインではないエンジンの一部
 * UGameplayTaskはGameplayTasksという、プラグインではないエンジンの一部
+* ActionRPGでは、Abilitiesフォルダ以下にGA_*, GE_*, TargetType_* が格納されている
