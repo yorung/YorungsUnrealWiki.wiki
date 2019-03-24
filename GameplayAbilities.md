@@ -17,6 +17,7 @@
 * 例: GA_GoblinMelee
 * 例: GA_GoblinRange01
 * 例: GA_SpiderMelee
+* ActionRPGでは、URPGGameplayAbilityという継承クラスを使う。FGameplayTagをキー、UGameplayEffectを値としたTMapで複数の行動パターンを定義している
 
 ### AttributeSet
 
@@ -25,6 +26,7 @@
 ### UGameplayEffect
 
 * プリフィクス GE_*
+* プレイヤーのレベルに応じたダメージ量等の調整をCurve Tableを指定することで行うことも可能
 
 ### コンボの実装
 
@@ -39,3 +41,7 @@
 * WeaponAttackNSが操作するのはWeaponActorというアクタが持つカプセルコリジョン
 * WeaponActorのOverlapでUAbilitySystemBlueprintLibrary::SendGameplayEventToActorという関数が呼ばれる。HitPauseで当たった瞬間世界の時間が遅くなっている
 
+### その他
+
+* FGameplayTagはGameplayTagsというモジュールで、プラグインではないエンジンの一部
+* UGameplayTaskはGameplayTasksという、プラグインではないエンジンの一部
