@@ -26,7 +26,9 @@
 
 * プリフィクス GE_*
 * プレイヤーのレベルに応じたダメージ量等の調整をCurve Tableを指定することで行うことも可能
-* ModifierとExecutionsがあり、プレイヤー初期値定義と行動（ダメージなど）両方に対応できる構造になっている
+* ModifiersとExecutionsがあり、プレイヤー初期値定義と行動（ダメージなど）両方に対応できる構造になっている
+* 攻撃はExecutions、ポーションはModifiers
+* プレイヤーの初期値のためのModifiersがあるのはレベルアップ対応のため。StartingStatsというCurveTableがそれを定義している
 
 ### コンボの実装
 
