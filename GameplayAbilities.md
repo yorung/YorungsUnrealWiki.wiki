@@ -2,7 +2,7 @@
 
 * GameplayAbilityプラグインとして提供
 * UAbilitySystemComponentをキャラに追加して使う
-
+* ActionRPGというサンプルが提供されている
 
 ### UGameplayAbility
 
@@ -10,8 +10,8 @@
 * アニメーションモンタージュをプロパティに持つ
 * アビリティタグでアビリティ発動排他処理やキャンセルを制御可能
 * ActionRPGでは、Abilitiesフォルダ以下に作っていた
-* ActionRPG命名規則：GA_[主体][武器]Melee
-* ActionRPG命名規則：GA_[主体]Skill[スキル名]
+* 命名規則：GA_[主体][武器]Melee
+* 命名規則：GA_[主体]Skill[スキル名]
 * 例: GA_PlayerAxeMelee
 * 例: GA_PlayerSkillFireball
 * 例: GA_GoblinMelee
@@ -26,3 +26,12 @@
 
 * プリフィクス GE_*
 
+### コンボの実装
+
+* モンタージュにNotifierが入っている。JumpSectionNSという
+
+### 攻撃の実装
+
+* 攻撃の当たり判定ON/OFFはWeaponAttackNSというAnimNotifyStateが定義されており、コリジョンをON/OFFしているだけ
+* WeaponAttackNSが操作するのはWeaponActorというアクタが持つカプセルコリジョン
+* WeaponActorのOverlapでUAbilitySystemBlueprintLibrary::SendGameplayEventToActorという関数が呼ばれる。HitPauseで当たった瞬間世界の時間が遅くなっている
