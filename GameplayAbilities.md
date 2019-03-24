@@ -31,7 +31,7 @@
 * モンタージュにNotifierが入っている。JumpSectionNSという。Notifierのインスタンスが次のセクションの名前を保持（複数保持可で、ランダムに遷移）
 * JumpSectionNSがプレイヤーのEnableComboPeriodというbool変数を期間中trueにしている
 * オートプレイ時にはJumpSectionNSの中でJumpSectionForComboという関数を呼んでいる
-* JumpSectionNSがプレイヤーにselfを参照させており、プレイヤーはそれによって遷移先を取得している
+* JumpSectionNSがプレイヤーにselfを参照させており、プレイヤーはそれによって遷移先を取得しUAnimInstance::Montage_SetNextSectionを呼ぶ
 
 ### 攻撃の実装
 
