@@ -17,3 +17,12 @@
 * 例: GA_GoblinMelee
 * 例: GA_GoblinRange01
 * 例: GA_SpiderMelee
+
+### AttributeSet
+
+* UAttributeSetを継承したクラスを定義し、ゲーム毎に必要な要素を定義する
+
+### UGameplayEffect
+
+* プリフィクス GE_*
+
