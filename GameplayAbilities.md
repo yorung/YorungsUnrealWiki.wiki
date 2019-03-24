@@ -28,7 +28,9 @@
 
 ### コンボの実装
 
-* モンタージュにNotifierが入っている。JumpSectionNSという
+* モンタージュにNotifierが入っている。JumpSectionNSという。Notifierのインスタンスが次のセクションの名前を保持（複数保持可で、ランダムに遷移）
+* JumpSectionNSがプレイヤーのEnableComboPeriodというbool変数を期間中trueにしている
+* オートプレイ時にはJumpSectionNSの中でJumpSectionForComboという関数を呼んでいる
 
 ### 攻撃の実装
 
