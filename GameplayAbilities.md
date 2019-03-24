@@ -46,7 +46,8 @@
 ### Notifierなど
 
 * BlockMovementInputNS ... 移動できなくなる。BP_PlayerControllerにbBlockedMovementとして実装
-* UseItemNS ... アイテムが使用されるタイミング。実装はSendGameplayEventToActorをEventTagだけ引数に呼んでいるだけ。
+* UseItemNS ... アイテムが使用されるタイミング。実装はSendGameplayEventToActorをEventTagだけ引数に呼ぶ
+* WeaponAttackNS ... 武器のコリジョンを有効化する。Overrapしたらターゲットを指定してSendGameplayEventToActorを呼ぶ
 
 ### その他
 
