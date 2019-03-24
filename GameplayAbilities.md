@@ -31,9 +31,11 @@
 * モンタージュにNotifierが入っている。JumpSectionNSという。Notifierのインスタンスが次のセクションの名前を保持（複数保持可で、ランダムに遷移）
 * JumpSectionNSがプレイヤーのEnableComboPeriodというbool変数を期間中trueにしている
 * オートプレイ時にはJumpSectionNSの中でJumpSectionForComboという関数を呼んでいる
+* JumpSectionNSがプレイヤーにselfを参照させており、プレイヤーはそれによって遷移先を取得している
 
 ### 攻撃の実装
 
 * 攻撃の当たり判定ON/OFFはWeaponAttackNSというAnimNotifyStateが定義されており、コリジョンをON/OFFしているだけ
 * WeaponAttackNSが操作するのはWeaponActorというアクタが持つカプセルコリジョン
 * WeaponActorのOverlapでUAbilitySystemBlueprintLibrary::SendGameplayEventToActorという関数が呼ばれる。HitPauseで当たった瞬間世界の時間が遅くなっている
+
