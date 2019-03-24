@@ -43,6 +43,10 @@
 * WeaponAttackNSが操作するのはWeaponActorというアクタが持つカプセルコリジョン
 * WeaponActorのOverlapでUAbilitySystemBlueprintLibrary::SendGameplayEventToActorという関数が呼ばれる。HitPauseで当たった瞬間世界の時間が遅くなっている
 
+### Notifierなど
+
+* BlockMovementInputNS ... 移動できなくなる。BP_PlayerControllerにbBlockedMovementとして実装
+
 ### その他
 
 * FGameplayTagはGameplayTagsというモジュールで、プラグインではないエンジンの一部
