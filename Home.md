@@ -10,6 +10,8 @@ UE4のメモ
 
 [[GC]]
 
+[[UPROPERTY]]
+
 [[Unreal Header Tool]]
 
 [[マクロ、テンプレート]]
