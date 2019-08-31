@@ -26,4 +26,10 @@
 
 * UPROPERTYを追加や削除してホットリロードするとしばしばエラーが出る。その時はエディタ再起動が正解。
 
-## 
+## 参照保持
+
+* UObjectを参照してGCを防ぐ
+* UPROPERTYで参照されていないとUObjectはGCされる
+* スマートポインタとは違う。参照中でも任意タイミングで破棄とGCが可能
+* 死んだ（Destroyされた）UObjectかをIsValidで安全に確認できる。基本、ダングリングポインタが発生しない。
+* UObjectを生ポインタで保持するのは危険。UPROPERTYか、TWeakObjectPtr 
