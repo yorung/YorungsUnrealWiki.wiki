@@ -29,7 +29,8 @@
 ## 参照保持
 
 * UObjectを参照してGCを防ぐ
+* シリアライズしたくないが参照保持したいならTransient
 * UPROPERTYで参照されていないとUObjectはGCされる
 * スマートポインタとは違う。参照中でも任意タイミングで破棄とGCが可能
 * 死んだ（Destroyされた）UObjectかをIsValidで安全に確認できる。基本、ダングリングポインタが発生しない。
-* UObjectを生ポインタで保持するのは危険。UPROPERTYか、TWeakObjectPtr 
+* UObjectを生ポインタで保持するのは危険。UPROPERTYか、TWeakObjectPtrで参照する
