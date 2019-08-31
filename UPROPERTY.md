@@ -53,5 +53,4 @@
 
 ## Cast
 
-* RTTI無しでUObjectをダウンキャストできる(要確認)
-
+* RTTI無しでUObjectをダウンキャストできる
