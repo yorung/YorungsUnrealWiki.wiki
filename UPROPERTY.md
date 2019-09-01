@@ -7,6 +7,7 @@
 ## UPROPERTYのその他役割
 
 * レプリケーション
+* リプレイシステム（レプリケーション前提）
 * 初期化、UPROPERTYだけ書いても0やnullptrで初期化されます（UCLASSの場合、USTRUCTの場合は制限あり）
 
 
