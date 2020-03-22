@@ -1,3 +1,5 @@
+# Epic Games Launcherのエンジンを使う場合
+
 Visual Studio 2019を入れてエディタからプロジェクト生成を試みる。
 
 An error occurred while trying to generate project files.
@@ -14,5 +16,16 @@ Visual Studio インストーラーから見ると、.NET Framework 4 - 4.6 개�
 - .NET Framework 4.8 개발 도구
 4.6.1, 4.6.2をインストールしてみると、生成に成功した。
 
+# GitHubから取った UE4.25.0-preview-2の場合
+
+次のようなエラーが出てビルドできない。
+
+Severity	Code	Description	Project	File	Line	Suppression State
+Error	C4800	Implicit conversion from 'ADODB::_Connection *const ' to bool. Possible information loss	UE4	C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.25.28610\INCLUDE\comip.h	311	
+Error	C4800	Implicit conversion from 'ADODB::_Recordset *const ' to bool. Possible information loss	UE4	C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.25.28610\INCLUDE\comip.h	311	
+
+検索すると以下がヒット。
+
+https://forums.unrealengine.com/development-discussion/engine-source-github/1602477-c4800-implicit-conversion-from-t-to-bool-compile-error-when-using-vs2019
 
 
