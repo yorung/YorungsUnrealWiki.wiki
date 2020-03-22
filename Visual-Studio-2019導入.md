@@ -55,3 +55,10 @@ Error	C4800	Implicit conversion from 'EnvDTE::_DTE *const ' to bool. Possible in
 Error	C4800	Implicit conversion from 'EnvDTE::Debugger *const ' to bool. Possible information loss	LiveCodingConsole	C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.25.28610\INCLUDE\comip.h	311	
 Error	MSB3075	The command "..\..\Build\BatchFiles\Build.bat LiveCodingConsole Win64 Debug -WaitMutex -FromMsBuild" exited with code 5. Please verify that you have sufficient rights to run this command.	LiveCodingConsole	C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.MakeFile.Targets	44	
 Warning	C4996	'GIsRequestingExit': Please use IsEngineExitRequested()/RequestEngineExit(const FString&) Please update your code to the new API before upgrading to the next release, otherwise your project will no longer compile.	UnrealInsightsCLI	C:\Sandbox\UnrealEngine\Engine\Source\Programs\UnrealInsightsCLI\Private\UnrealInsightsCLI.cpp	54	
+
+
+# VS2019のまま、VS2017のToolchainを入れれば良いとのこと
+
+やってみる。
+
+MSVC v141 - VS2017 C++ x64/x86 빌드 도구(v.... を追加
