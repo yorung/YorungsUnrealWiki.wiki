@@ -30,4 +30,8 @@ https://forums.unrealengine.com/development-discussion/engine-source-github/1602
 
 Arguments.Add("/wd4800");を追加すると通るらしい。
 
+読み進めていると、しばしば同様のエラーは発生しているらしい。
+エンジン内部で、C4800が発生しているものは本家で修正されている。
 
+しかし、スレッドでエラーになっているのがエピックさんのコードであり、今回エラーになっているのが「MSVC\14.25.28610\INCLUDE\comip.h」であるという点が異なる。
+もしかすると、エピックさんはVS2017で開発しているのかもしれない。
