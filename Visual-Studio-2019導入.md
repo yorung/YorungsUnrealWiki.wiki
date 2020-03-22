@@ -61,7 +61,12 @@ Warning	C4996	'GIsRequestingExit': Please use IsEngineExitRequested()/RequestEng
 
 やってみる。
 
-MSVC v141 - VS2017 C++ x64/x86 빌드 도구(v.... を追加
-MSVC v142 - VS2019 C++ x64/x86 빌드 도구(v.... は入ったまま
-ちなみに、
-Windows 10 SDK(10.0.18362.0) が入っている。
+* MSVC v141 - VS2017 C++ x64/x86 빌드 도구(v.... を追加
+* MSVC v142 - VS2019 C++ x64/x86 빌드 도구(v.... は入ったまま
+
+ちなみに、Windows 10 SDK(10.0.18362.0) が入っている。
+
+GenerateProjectFiles.bat -2017
+と、オプションを指定しないとVS2017としてプロジェクト生成されないようだった。
+
+その状態で、VS2019上からビルドを試みるも、Visual StudioがVS2017がインストールされていないとビルドできないと表示される。
