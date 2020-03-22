@@ -28,4 +28,6 @@ Error	C4800	Implicit conversion from 'ADODB::_Recordset *const ' to bool. Possib
 
 https://forums.unrealengine.com/development-discussion/engine-source-github/1602477-c4800-implicit-conversion-from-t-to-bool-compile-error-when-using-vs2019
 
+Arguments.Add("/wd4800");を追加すると通るらしい。
+
 
