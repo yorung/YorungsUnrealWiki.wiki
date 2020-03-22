@@ -28,4 +28,4 @@ UE4のメモ
 
 [[コリジョン]]
 
-[[Visual Studio 2019を入れてプロジェクトの生成が出来ない場合は、.NET Framework 4.6.xを入れてみる。]]
+[[Visual Studio 2019導入]]
