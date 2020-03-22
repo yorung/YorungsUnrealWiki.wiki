@@ -62,3 +62,6 @@ Warning	C4996	'GIsRequestingExit': Please use IsEngineExitRequested()/RequestEng
 やってみる。
 
 MSVC v141 - VS2017 C++ x64/x86 빌드 도구(v.... を追加
+MSVC v142 - VS2019 C++ x64/x86 빌드 도구(v.... は入ったまま
+ちなみに、
+Windows 10 SDK(10.0.18362.0) が入っている。
