@@ -32,9 +32,9 @@ https://answers.unrealengine.com/questions/417980/blueprint-functions-not-access
 
 また、GetWorldはエディタのみ実装すれば良いため、以下のようにする。
 
-#if WITH_EDITOR
-virtual UWorld* GetWorld() const override { return HasAllFlags(RF_ClassDefaultObject) ? nullptr : Super::GetWorld(); }
-#endif
+	#if WITH_EDITOR
+	virtual UWorld* GetWorld() const override { return HasAllFlags(RF_ClassDefaultObject) ? nullptr : Super::GetWorld(); }
+	#endif
 
 
 
