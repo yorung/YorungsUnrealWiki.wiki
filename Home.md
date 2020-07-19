@@ -12,6 +12,8 @@ Unrela Engineのメモ
 
 [[UPROPERTY]]
 
+[[UObject]]
+
 [[Unreal Header Tool]]
 
 [[マクロ、テンプレート]]
