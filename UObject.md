@@ -17,7 +17,10 @@ Outerは指定したほうが便利と思われるため、NameかClassを指定
 BPクラスを生成する場合は必然的にClass指定になります。
 C++のクラスを生成する場合は、Tと同じ型のStaticClassかNAME_Noneを指定しておくのが面倒ではなくて良いかと思います。
 
+## Construct Object from Classについて
 
+BPからNewObjectをするもの。
+ただ、ActorなどのBPではできるが、UObject等から直接派生してきた場合はConstruct Object from Classノードが配置できない。
 
 
 
