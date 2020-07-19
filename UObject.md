@@ -17,13 +17,24 @@ Outerは指定したほうが便利と思われるため、NameかClassを指定
 BPクラスを生成する場合は必然的にClass指定になります。
 C++のクラスを生成する場合は、Tと同じ型のStaticClassかNAME_Noneを指定しておくのが面倒ではなくて良いかと思います。
 
-## Construct Object from Classについて
+## WorldContextについて
 
-BPからNewObjectをするもの。
-ただ、ActorなどのBPではできるが、UObject等から直接派生してきた場合は、以下ノードの配置ができなくなる。
+UObject等から直接派生してきた場合は、以下ノードの配置ができなくなる。
 - Construct Object from Class
 - Spawn Actor from Class
 - meta=(WorldContext="...")が指定されているUFUNCTION
+
+'WorldContext'と認められるオブジェクトは上記が配置可能。
+
+具体的には、UObject::ImplementsGetWorld がtrueを返すようにGetWorldを実装すればいい。
+
+https://answers.unrealengine.com/questions/417980/blueprint-functions-not-accessible-from-uobject-de.html に詳しい。
+
+また、GetWorldはエディタのみ実装すれば良いため、以下のようにする。
+
+`#if WITH_EDITOR
+	virtual UWorld* GetWorld() const override { return HasAllFlags(RF_ClassDefaultObject) ? nullptr : Super::GetWorld(); }
+#endif`
 
 
 
