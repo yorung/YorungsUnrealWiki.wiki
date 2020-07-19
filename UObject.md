@@ -20,7 +20,12 @@ C++のクラスを生成する場合は、Tと同じ型のStaticClassかNAME_Non
 ## Construct Object from Classについて
 
 BPからNewObjectをするもの。
-ただ、ActorなどのBPではできるが、UObject等から直接派生してきた場合はConstruct Object from Classノードが配置できない。
+ただ、ActorなどのBPではできるが、UObject等から直接派生してきた場合は、以下ノードの配置ができなくなる。
+- Construct Object from Class
+- Spawn Actor from Class
+- meta=(WorldContext="...")が指定されているUFUNCTION
+
+
 
 
 
