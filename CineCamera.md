@@ -16,3 +16,8 @@
 * 90mm => 15°
 
 
+Wikipediaの記事と一致はしないものの、近い値にはなっている。
+
+https://en.wikipedia.org/wiki/Angle_of_view
+
+
